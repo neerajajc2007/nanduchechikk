@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Chechi, By Your Aniyathi ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+:root{--ink:#eee5f7;--muted:#bba8ce;--bg:#100719;--panel:#1b0c29;--panel2:#241035;--line:#4d2b68;--accent:#a77acb;--deep:#35164d;--glow:#75449a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#2b1240 0%,#160921 42%,#0d0614 100%);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.7}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.12}
+h1{font-size:clamp(3rem,8vw,6.5rem);margin:.3em 0}
+h2{font-size:clamp(2.3rem,5vw,4rem);margin:0 0 .45em}
+h3{font-size:1.8rem;margin:.2em 0 .5em}
+p{color:var(--muted)}
+section{padding:90px 7vw;max-width:1100px;margin:auto}
+.eyebrow{letter-spacing:.24em;text-transform:uppercase;font-size:.7rem;color:#a985c5}
+.btn{border:1px solid #8156a0;background:linear-gradient(135deg,#51266e,#291039);color:#f4eafb;padding:13px 24px;border-radius:999px;box-shadow:0 0 25px #6b3c8b33;transition:.25s}
+.btn:hover{transform:translateY(-2px);background:linear-gradient(135deg,#68388a,#35164d);box-shadow:0 0 28px #9a68c655}
+.screen{min-height:100svh;display:grid;place-items:center;text-align:center;padding:45px 7vw;position:relative;overflow:hidden}
+.screen-inner{max-width:760px;position:relative;z-index:2}
+.flower{position:absolute;color:#70408f;font-size:clamp(22px,4vw,48px);opacity:.42;animation:float 8s ease-in-out infinite;user-select:none}
+.flower:nth-child(2){top:15%;left:9%}.flower:nth-child(3){right:8%;top:20%;animation-delay:1.5s}.flower:nth-child(4){left:16%;bottom:15%;animation-delay:3s}.flower:nth-child(5){right:15%;bottom:10%;animation-delay:2s}
+@keyframes float{50%{transform:translateY(-18px) rotate(15deg)}}
+.hidden{display:none!important}
+.pop{animation:pop .55s ease both}
+@keyframes pop{0%{transform:scale(.2) rotate(-30deg);opacity:0}70%{transform:scale(1.2);opacity:1}100%{transform:scale(1);opacity:1}}
+#yay{font-family:'Cormorant Garamond',serif;font-size:4rem;color:#c6a5df;margin:12px}
+.divider{width:90px;height:1px;background:#80539d;margin:30px auto}
+.card{background:linear-gradient(145deg,#21102fdd,#160a20ee);border:1px solid #49285f;border-radius:22px;padding:clamp(24px,5vw,48px);box-shadow:0 20px 70px #0005}
+.letter{max-width:760px;margin:auto;font-family:'Cormorant Garamond',serif;font-size:1.28rem;line-height:1.75}
+.letter p{color:#d5c3e3}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.tile{border:1px solid #4a2a61;background:#1a0c26;border-radius:18px;padding:24px;text-align:left}
+.tile button{width:100%;text-align:left;background:none;border:0;color:var(--ink);padding:0}
+.tile p{margin-bottom:0}
+.reveal{margin-top:18px;padding-top:16px;border-top:1px solid #4b2b61;color:#d7c2e7}
+.photo-slot{aspect-ratio:4/5;border:1px dashed #79569a;border-radius:15px;display:grid;place-items:center;background:linear-gradient(145deg,#251035,#13091d);overflow:hidden;color:#bda5d1;text-align:center;padding:14px}
+.photo-slot img{width:100%;height:100%;object-fit:cover}
+.photo-note{font-size:.85rem;color:#a98fbd}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.final{min-height:90svh;display:grid;place-items:center;text-align:center}
+.envelope{width:min(330px,80vw);height:210px;margin:35px auto;background:linear-gradient(145deg,#51276d,#29103b);border:1px solid #946ab0;border-radius:12px;display:grid;place-items:center;box-shadow:0 20px 60px #0007;position:relative;overflow:hidden}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#6c4387 50%,transparent 51%),linear-gradient(35deg,transparent 49%,#6c4387 50%,transparent 51%);opacity:.6}
+.envelope span{position:relative;font-size:3rem;color:#d9c1eb}
+.time-message{max-width:650px;margin:25px auto}
+footer{text-align:center;padding:30px;color:#806494;font-size:.8rem}
+@media(max-width:650px){section{padding:70px 6vw}.timeline{grid-template-columns:1fr}.letter{font-size:1.15rem}}
+</style>
+</head>
+<body>
+<header class="screen" id="welcome">
+ <span class="flower">✿</span><span class="flower">❀</span><span class="flower">✽</span><span class="flower">✿</span>
+ <div class="screen-inner">
+  <div class="eyebrow">a little something made with love</div>
+  <h1>For My Chechi,<br>By Your Aniyathi ♡</h1>
+  <p class="serif" style="font-size:1.45rem;color:#d4c0e3">Dear Nandana, your little sister made something specially for you — not because you asked, but simply because she wanted to. Would you like to take a look?</p>
+  <button class="btn" onclick="startSurprise()">Take a look at it</button>
+  <div id="yay" class="hidden">YAY ♡</div>
+ </div>
+</header>
+
+<section id="intro" class="hidden" style="text-align:center">
+ <div class="eyebrow">just for you</div><h2>Nandu chechi,</h2>
+ <p class="serif" style="font-size:1.6rem;color:#d9c5e8">I have something for you, which I specially made for you.</p>
+ <button class="btn" onclick="showNext('intro2')">Click ♡</button>
+</section>
+<section id="intro2" class="hidden" style="text-align:center">
+ <p class="serif" style="font-size:1.7rem;color:#d9c5e8">And I know how happy you must be to see this. And I want to make you even happier. So let's get inside.</p>
+ <button class="btn" onclick="showNext('main')">Get inside ♡</button>
+</section>
+
+<main id="main" class="hidden">
+<section id="my-letter">
+ <div class="eyebrow">a letter from your aniyathi</div><h2>My dearest Nandu chechi,</h2>
+ <div class="card letter">
+  <p>Sometimes I fail to express how much I love you. Sometimes I feel like I'm a terrible sister, but I'm trying to change that. I want to be a good sister to you, just like you have always been to me.</p>
+  <p>Actually, I can't even call you just a good sister, because you're not just a good sister. You are literally my second mother.</p>
+  <p>You are one of the best things I could have received in this lifetime. You are a great, great, great sister, and you fill a place in my life that nobody else ever could.</p>
+  <p>When I thought I was in darkness, our parents were there for me, but there was always another hand reaching out to help me climb up. And that hand was yours.</p>
+  <p>I promise to be by your side through your ups and downs, even if the whole world is against you. You are more than a sister to me. You are a mother, and someone who has practically raised me.</p>
+  <p>I hope 2027 becomes a beautiful year for you. I hope you achieve the wishes you carry in your heart, find happiness, and receive all the good things you deserve.</p>
+  <p>And I hope you gain at least a little consciousness this year. You know what I mean. 😭</p>
+  <p>CONVEY MY REGARDS TO ALL YOUR BOYFRIENDS.</p>
+  <p style="text-align:right;color:#d8bce9">Love you so, so much, Nandu chechi.<br>Forever your aniyathi. ♡</p>
+ </div>
+</section>
+
+<section id="pictures">
+ <div class="eyebrow">little pieces of you</div><h2>Some pictures ♡</h2>
+ <p>A few pictures that deserve a place here.</p>
+ <div class="grid">
+  <div class="tile"><div class="photo-slot"><span>Photo 1<br>♡</span></div><p class="photo-note">Add a picture of Nandu chechi here.</p></div>
+  <div class="tile"><div class="photo-slot"><span>Photo 2<br>♡</span></div><p class="photo-note">Add another favourite picture here.</p></div>
+ </div>
+</section>
+
+<section id="2027">
+ <div class="eyebrow">little notes for the year ahead</div><h2>Letters for 2027 ♡</h2>
+ <p>Click each little letter to open it.</p>
+ <div class="grid">
+  <article class="tile"><button onclick="toggleLetter('l1')"><h3>A little note for you</h3><p>Open this letter ♡</p></button><div id="l1" class="reveal hidden">A little reminder to carry with you into 2027: may this year bring you lovely surprises, brave beginnings, and moments worth remembering. ♡</div></article>
+  <article class="tile"><button onclick="toggleLetter('l2')"><h3>Find happiness even in the worst moments</h3><p>Open this letter ♡</p></button><div id="l2" class="reveal hidden">Even when a day doesn't go the way you hoped, I wish you find a tiny reason to smile. You deserve gentle days, happy moments, and hope that stays. ♡</div></article>
+ </div>
+ <p class="photo-note">The first letter title/text can be changed once you send me the exact wording you meant.</p>
+</section>
+
+<section id="timeline">
+ <div class="eyebrow">then and now</div><h2>Our Little Timeline ♡</h2>
+ <div class="timeline">
+  <div class="tile"><div class="photo-slot"><span>Our childhood photo<br>♡</span></div><h3>Back then</h3><p>Two little sisters, beginning a lifetime of memories.</p></div>
+  <div class="tile"><div class="photo-slot"><span>Our recent photo<br>♡</span></div><h3>And now</h3><p>Still us. A little older, with a whole lot more memories.</p></div>
+ </div>
+</section>
+
+<section id="special">
+ <div class="eyebrow">a thing I want you to know</div><h2>Reasons You're Special ♡</h2>
+ <div class="card"><p class="serif" style="font-size:1.7rem;color:#dfcce9">Anyone can be a sister, but not everyone can be both a sister and a mother. And you are both to me. That's what makes you more special than anyone. ♡</p></div>
+</section>
+
+<section id="unsaid">
+ <div class="eyebrow">from the bottom of my heart</div><h2>Things I Never Say Out Loud</h2>
+ <div class="card"><p class="serif" style="font-size:2rem;color:#dfcce9">I love you so much more than you could ever think. ♡</p></div>
+</section>
+
+<section id="promise">
+ <div class="eyebrow">always and forever</div><h2>A Promise to You</h2>
+ <div class="card"><p class="serif" style="font-size:1.8rem;color:#dfcce9">I'll always be by your side. Even in darkness, just reach out and I'll be there. ♡</p></div>
+</section>
+
+<section class="final" id="capsule">
+ <div class="screen-inner">
+  <div class="eyebrow">31 december 2026 · a little time capsule</div><h2>One last thing, chechi…</h2>
+  <p>There's one more little thing I saved just for you.</p>
+  <button class="envelope" onclick="openCapsule()" aria-label="Open the purple envelope"><span>✉</span></button>
+  <div id="capsule-message" class="card time-message hidden">
+   <p class="serif" style="font-size:1.55rem;color:#e0cde9">If you ever feel down, remember that you have two siblings who love you endlessly and would do absolutely anything to see you happy.</p>
+   <div class="divider"></div>
+   <p class="serif" style="font-size:1.55rem;color:#e0cde9">If you ever wonder how much you mean to me, come back here. This little website will always remind you that you are loved by your aniyathi.</p>
+   <h3>In every lifetime, I hope I get to be your little sister again.</h3>
+   <p>Forever your aniyathi. ♡</p>
+  </div>
+ </div>
+</section>
+</main>
+<footer>made with all my love ♡</footer>
+<script>
+function startSurprise(){
+ const yay=document.getElementById('yay');yay.classList.remove('hidden');yay.classList.add('pop');
+ for(let i=0;i<24;i++){const f=document.createElement('span');f.className='flower pop';f.textContent=['✿','❀','✽'][i%3];f.style.left=(Math.random()*94)+'%';f.style.top=(Math.random()*90)+'%';f.style.position='fixed';f.style.zIndex='5';f.style.pointerEvents='none';document.body.appendChild(f);setTimeout(()=>f.remove(),1900)}
+ setTimeout(()=>{document.getElementById('intro').classList.remove('hidden');document.getElementById('intro').scrollIntoView({behavior:'smooth'})},850);
+}
+function showNext(id){const el=document.getElementById(id);el.classList.remove('hidden');el.scrollIntoView({behavior:'smooth'});if(id==='main'){document.getElementById('main').classList.remove('hidden')}}
+function toggleLetter(id){document.getElementById(id).classList.toggle('hidden')}
+function openCapsule(){document.getElementById('capsule-message').classList.remove('hidden');document.getElementById('capsule-message').scrollIntoView({behavior:'smooth',block:'center'})}
+</script>
+</body>
+</html>
